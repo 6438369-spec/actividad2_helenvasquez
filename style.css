@@ -1,0 +1,120 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #eef7f0;
+}
+
+/* GRID */
+.container {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer";
+}
+
+/* HEADER */
+header {
+    grid-area: header;
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAV FLEXBOX */
+nav {
+    grid-area: nav;
+    background: #66bb6a;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav li {
+    margin: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background: #2e7d32;
+}
+
+/* MAIN */
+main {
+    grid-area: main;
+    padding: 20px;
+}
+
+/* INFO */
+.info {
+    margin-bottom: 20px;
+}
+
+/* CARDS FLEXBOX */
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 15px;
+    border: 2px solid #66bb6a;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* GALERÍA */
+.galeria {
+    text-align: center;
+}
+
+.imagenes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.imagenes img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    border: 3px solid #2e7d32;
+}
+
+/* FOOTER */
+footer {
+    grid-area: footer;
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
